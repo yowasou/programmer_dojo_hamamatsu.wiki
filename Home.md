@@ -4,6 +4,12 @@
 
 - [[ProgrammerDojo浜松とは？]]
 
+### ProgrammerDojo浜松: 第2回 Unityゲームプログラミング勉強会
+
+- 6/16(日)
+- https://connpass.com/event/131119/
+- [[議事録(2)]]
+
 ### ProgrammerDojo浜松: 第1回 Unityなどゲームプログラム環境
 
 - 5/13(日)
