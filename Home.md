@@ -4,11 +4,11 @@
 
 - [[ProgrammerDojo浜松とは？]]
 
-### ProgrammerDojo浜松: 第7回 Unityゲームプログラミング勉強会
+### ProgrammerDojo浜松: 第6回 Unityゲームプログラミング勉強会
 
 - 10/14(月)
 - イベントページ無し
-- [[議事録(7)]]
+- [[議事録(6)]]
 
 ### ProgrammerDojo浜松: 第2回 Unityゲームプログラミング勉強会
 
